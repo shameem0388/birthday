@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden;
+}
+
+.container {
+  text-align: center;
+  z-index: 10;
+}
+
+.title {
+  font-size: 3rem;
+  color: #fff;
+  animation: glow 2s infinite alternate;
+}
+
+.name {
+  font-size: 1.5rem;
+  color: #fff;
+  margin: 10px 0 20px;
+}
+
+button {
+  padding: 12px 25px;
+  font-size: 1rem;
+  border: none;
+  border-radius: 30px;
+  background: #fff;
+  color: #ff4d6d;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #ff4d6d;
+  color: #fff;
+}
+
+/* Glow animation */
+@keyframes glow {
+  from {
+    text-shadow: 0 0 10px #fff;
+  }
+  to {
+    text-shadow: 0 0 25px yellow;
+  }
+}
+
+/* Balloons */
+.balloons {
+  position: absolute;
+  bottom: -150px;
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+}
+
+.balloon {
+  width: 80px;
+  height: 100px;
+  background: red;
+  border-radius: 50% 50% 50% 50%;
+  animation: float 6s infinite ease-in;
+}
+
+.balloon:nth-child(1) { background: #ff4d6d; animation-delay: 0s; }
+.balloon:nth-child(2) { background: #ffd166; animation-delay: 1s; }
+.balloon:nth-child(3) { background: #06d6a0; animation-delay: 2s; }
+.balloon:nth-child(4) { background: #4dabf7; animation-delay: 3s; }
+
+@keyframes float {
+  0% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-120vh);
+    opacity: 0;
+  }
+}
